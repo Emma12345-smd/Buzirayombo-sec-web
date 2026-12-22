@@ -202,3 +202,4 @@ navLinks.forEach(function(link) {
         navMenu.classList.remove("active");
     });
 });
+console.log("BUZIRAYOMBO JAVASCRIPT IS RUNNING");
